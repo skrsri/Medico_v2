@@ -10,5 +10,6 @@ Requires-Dist: pypdf
 Requires-Dist: huggingface_hub
 Requires-Dist: flask
 Requires-Dist: python-dotenv
+Requires-Dist: langchain-groq
 Dynamic: author
 Dynamic: requires-dist
